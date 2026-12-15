@@ -6,7 +6,7 @@ import styles from '../offer.module.css';
 
 export const metadata: Metadata = {
   title: 'Book an Acquisition System Fit Call | RGP',
-  description: 'Choose a time to discuss building your in-house restoration client acquisition system with RGP.',
+  description: 'Choose a time to discuss building your in-house client acquisition system for your home service company with RGP.',
   alternates: { canonical: '/in-house-acquisition/book' },
   robots: { index: false, follow: true },
 };

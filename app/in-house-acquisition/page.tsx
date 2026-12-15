@@ -3,8 +3,8 @@ import Link from 'next/link';
 import { ArrowDown, ArrowRight, Check, Crosshair, KeyRound, Layers3, SlidersHorizontal } from 'lucide-react';
 import styles from './offer.module.css';
 
-const title = 'In-House Client Acquisition for Restoration Companies | RGP';
-const description = 'Own your restoration company’s AI-enabled client acquisition system. RGP builds and hands it over for $25,000, with ongoing fractional CMO support at $1,500 per month.';
+const title = 'In-House Client Acquisition for Home Service Companies | RGP';
+const description = 'Own your home service company’s AI-enabled client acquisition system. RGP builds and hands it over for $25,000, with ongoing fractional CMO support at $1,500 per month.';
 
 export const metadata: Metadata = {
   title,
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 };
 
 const deliverables = [
-  { icon: Crosshair, title: 'Campaigns for the jobs you want', copy: 'Define your priority services, territories and job types. Build the campaigns and landing pages around the work your crews can take on.' },
+  { icon: Crosshair, title: 'Campaigns for the jobs you want', copy: 'Define the services, ZIP codes and job types you want to grow. Build the campaigns and landing pages around the work your crews can take on.' },
   { icon: Layers3, title: 'A clear path from inquiry to job', copy: 'Set up lead routing, follow-up and pipeline stages so your sales team knows who owns each inquiry and what happens next.' },
   { icon: KeyRound, title: 'A handoff your team can run', copy: 'Get admin access, campaign assets, reporting and documented workflows. Train your team to use AI for campaign drafts and follow-up copy, then review and publish changes inside accounts you control.' },
 ];
@@ -34,11 +34,11 @@ const cases = [
 ];
 
 const questions = [
-  ['Who is this built for?', 'Established restoration companies doing $3M+ annually with room for more jobs and someone on the team who can own lead follow-up and day-to-day execution. The owner and sales lead should be involved in the rollout.'],
+  ['Who is this built for?', 'Home service companies with room for more jobs and someone who can own lead follow-up and day-to-day execution. That includes HVAC, plumbing, electrical, roofing, restoration and other trades. The owner and sales lead should be involved in the rollout.'],
   ['Do we have to replace our current agency or tools?', 'We start by mapping what you already use, who controls each account and what can carry over. If an agency holds any assets or access, we identify what can transfer and what needs to be rebuilt before you approve the scope.'],
   ['Who makes campaign changes after launch?', 'Your team has the access and training to make day-to-day changes. Each month, your fractional CMO reviews performance with the owner and sales team, helps choose the next changes and works with your team to adjust campaigns and follow-up.'],
   ['What does the investment include?', 'The $25,000 covers the initial system build, implementation and handoff. The $1,500 monthly covers fractional CMO support. Media spend and third-party tools are budgeted separately. We confirm scope, timeline and terms together before you decide.'],
-  ['What happens on the fit call?', 'We’ll look at who controls your current accounts, how inquiries become jobs and where your team needs help. Bring your priority services, service area and a rough picture of current lead flow.'],
+  ['What happens on the fit call?', 'We’ll look at who controls your current accounts, how inquiries become jobs and where your team needs help. Bring your priority services, service area and a rough picture of current lead flow. We’ll also discuss how your team handles urgent calls, estimates and seasonal demand.'],
 ];
 
 function BookLink() {
@@ -64,9 +64,9 @@ export default function AcquisitionOffer() {
       <section className={styles.hero} aria-labelledby="offer-title">
         <div className={styles.wrap}>
           <div className={styles.heroCopy}>
-            <p className={styles.kicker}>For restoration companies doing $3M+ annually</p>
+            <p className={styles.kicker}>For home service companies</p>
             <h1 id="offer-title">The old agency model is dead. <em>AI is the future.</em></h1>
-            <p className={styles.lead}>Bring client acquisition in-house. RGP builds your campaigns, lead workflows and reporting in accounts you own. Your team uses AI to draft and test changes faster, with a fractional CMO helping you decide what to change each month.</p>
+            <p className={styles.lead}>AI-enabled home service companies can respond to leads faster, test offers sooner and put more budget behind the work that books. RGP builds that acquisition system in accounts you own, with a fractional CMO helping your team improve it every month.</p>
             <div className={styles.actions}>
               <BookLink />
               <a className={styles.secondary} href="#investment">See investment <ArrowDown aria-hidden="true" size={16} /></a>
@@ -76,7 +76,7 @@ export default function AcquisitionOffer() {
           <figure className={styles.diagram}>
             <figcaption><span>Inside your business</span><span><KeyRound size={16} aria-hidden="true" /> You hold admin access</span></figcaption>
             <ol>
-              <li><Crosshair aria-hidden="true" /><div><strong>Campaigns</strong><span>Target the jobs and territories you choose</span></div></li>
+              <li><Crosshair aria-hidden="true" /><div><strong>Campaigns</strong><span>Target the services and ZIP codes you choose</span></div></li>
               <li><Layers3 aria-hidden="true" /><div><strong>Sales pipeline</strong><span>Route inquiries and follow up with clear ownership</span></div></li>
               <li><SlidersHorizontal aria-hidden="true" /><div><strong>Booked jobs and revenue</strong><span>Use outcomes to guide the next campaign changes</span></div></li>
             </ol>
@@ -89,7 +89,7 @@ export default function AcquisitionOffer() {
         <div className={styles.wrap}>
           <p className={styles.kicker}>The one-time build</p>
           <h2 id="system-title">From first click to booked job.</h2>
-          <p className={styles.intro}>When an agency holds the logins, the reporting or the campaign assets, even a simple change can turn into a handoff. We build the system with your team and put the controls in your hands.</p>
+          <p className={styles.intro}>Speed matters when homeowners are calling several companies for the same job. Your team can route inquiries immediately, use AI to draft and test new offers, and see which campaigns put work on the schedule. You hold the logins and decide what goes live.</p>
           <div className={styles.cards}>
             {deliverables.map(({ icon: Icon, title, copy }) => (
               <article className={styles.card} key={title}>
@@ -120,7 +120,7 @@ export default function AcquisitionOffer() {
       <section className={styles.section} aria-labelledby="proof-title">
         <div className={styles.wrap}>
           <p className={styles.kicker}>RGP case studies</p>
-          <h2 id="proof-title">Growth work in restoration.</h2>
+          <h2 id="proof-title">Results from RGP’s restoration clients.</h2>
           <div className={styles.cards}>
             {cases.map(([name, amount, period, slug]) => (
               <article className={styles.proof} key={slug}>
@@ -165,8 +165,8 @@ export default function AcquisitionOffer() {
 
       <section className={styles.close} aria-labelledby="close-title">
         <div className={styles.wrap}>
-          <h2 id="close-title">Could your team run acquisition in-house?</h2>
-          <p>Bring your current setup. We’ll talk through what you already own, what needs building and who on your team would run it.</p>
+          <h2 id="close-title">Don’t miss the AI wave.</h2>
+          <p>Every month you wait gives faster competitors another month to learn which offers work, tighten their follow-up and win jobs in your market. Bring your current setup to the call and we’ll map what it would take to go live with your own system.</p>
           <BookLink />
         </div>
       </section>
