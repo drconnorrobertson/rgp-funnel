@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowDown, ArrowRight, Check, Crosshair, KeyRound, Layers3, SlidersHorizontal } from 'lucide-react';
 import styles from './offer.module.css';
 
@@ -73,16 +74,19 @@ export default function AcquisitionOffer() {
             </div>
             <p className={styles.heroPrice}><strong>$25,000</strong> system build <span aria-hidden="true">/</span> <strong>$1,500/mo</strong> fractional CMO</p>
           </div>
-          <figure className={styles.diagram}>
-            <figcaption><span>Inside your business</span><span><KeyRound size={16} aria-hidden="true" /> You hold admin access</span></figcaption>
-            <ol>
-              <li><Crosshair aria-hidden="true" /><div><strong>Campaigns</strong><span>Target the services and ZIP codes you choose</span></div></li>
-              <li><Layers3 aria-hidden="true" /><div><strong>Sales pipeline</strong><span>Route inquiries and follow up with clear ownership</span></div></li>
-              <li><SlidersHorizontal aria-hidden="true" /><div><strong>Booked jobs and revenue</strong><span>Use outcomes to guide the next campaign changes</span></div></li>
-            </ol>
-            <div className={styles.diagramFoot}><span aria-hidden="true" /> Monthly review with your owner, sales team and fractional CMO</div>
-          </figure>
+          <div className={styles.heroVisual}>
+            <Image src="/in-house-acquisition/home-service-team.jpg" alt="Home service team reviewing a tablet beside their service van" fill preload sizes="(max-width: 850px) calc(100vw - 36px), 540px" />
+            <div className={styles.visualCaption}><KeyRound size={19} aria-hidden="true" /> Your accounts. Your customer data.</div>
+          </div>
         </div>
+      </section>
+
+      <section className={styles.flow} aria-label="How the acquisition system works">
+        <ol className={styles.wrap}>
+          <li><Crosshair aria-hidden="true" /><div><strong>Reach the right jobs</strong><span>Campaigns for your services and ZIP codes</span></div></li>
+          <li><Layers3 aria-hidden="true" /><div><strong>Follow up quickly</strong><span>Clear routing and a sales pipeline your team owns</span></div></li>
+          <li><SlidersHorizontal aria-hidden="true" /><div><strong>Improve every month</strong><span>Review booked jobs and adjust with your CMO</span></div></li>
+        </ol>
       </section>
 
       <section id="system" className={styles.section} aria-labelledby="system-title">
